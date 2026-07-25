@@ -20,8 +20,8 @@ I.Settings.registerGroup {
         {
             key = "factions",
             name = "Some Factions",
-            description = "This is a set-like map. Meaning, these values are actually indices of a { [text] = true } table.\n\n" ..
-                "Any text you input will be cas to lowercase for ease of use down the line (it can be disabled).",
+            description = "This is a set-like map. Meaning, these values are actually indices of a [ [text] = true ] table.\n\n" ..
+                "Any text you input will be cast to lowercase for ease of use down the line (it can be disabled).",
             renderer = "TextSet_V1",
             argument = {
                 lower = true, -- optional, defaults to false

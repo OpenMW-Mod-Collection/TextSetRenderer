@@ -1,2 +1,2 @@
 MENU: scripts/TextSetRenderer/textSetRenderer.lua
-PLAYER: scripts/TextSetRenderer/example.lua
+#PLAYER: scripts/TextSetRenderer/example.lua
